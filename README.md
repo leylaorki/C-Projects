@@ -1,21 +1,12 @@
 # C Projects
 
-This repository contains my C programming projects as I improve my programming skills.
+This repository contains projects I have developed while learning and improving my skills in C programming.
 
-## Projects
+Each project focuses on practicing different programming concepts, improving problem-solving skills, and gaining hands-on experience.
 
-### 01 - Basic Calculator
-A simple calculator that performs basic arithmetic operations.
-
-### 02 - Shape Drawing Menu
-A console application that draws different shapes using nested loops.
-
-### 03 - Number Guessing Game
-A number guessing game with input validation and a maximum of 10 attempts.
-
-## Technologies
+## Technologies & Tools
 - C Programming Language
-- Clion
+- CLion
 - GitHub
 
-*More projects will be added as I continue learning C.*
+*This repository will continue to grow as I learn new concepts and develop more projects.
